@@ -1,56 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=imene-ch"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=imene-ch&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=imene-ch&mode=dark&v=2026-11-11" width="100%" alt="chehata imene's code pet" />
+</picture></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Imene%20Chehata&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Big%20Data%20and%20Data%20Science%20Student&descAlignY=58&descSize=18" width="100%"/>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<a href="https://www.linkedin.com/in/chehata-imene-59b347311">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:chehataimene9@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=imene-ch&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=imene-ch&mode=dark&v=2026-11-11" width="100%" alt="About chehata imene: AI &amp;amp; Data Science student | Machine Learning · Deep Learning · Python | Building intelligent systems" />
+</picture>
 
-</div>
+<a href="https://github.com/imene-ch/machine-translation-rnn-vs-marianmt"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=0&r=machine-translation-rnn-vs-marianmt&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=0&r=machine-translation-rnn-vs-marianmt&mode=dark&v=2026-11-11" width="49%" alt="machine-translation-rnn-vs-marianmt: " /></picture></a> <a href="https://github.com/imene-ch/sentiment-analysis-lstm-vs-bert"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=1&r=sentiment-analysis-lstm-vs-bert&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=1&r=sentiment-analysis-lstm-vs-bert&mode=dark&v=2026-11-11" width="49%" alt="sentiment-analysis-lstm-vs-bert: Comparing LSTM and fine-tuned BERT for sentiment analysis on IMDB movie reviews — 92.64% accuracy with BERT vs 56.91% with LSTM" /></picture></a>
+<a href="https://github.com/imene-ch/imene-ch"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=2&r=imene-ch&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=2&r=imene-ch&mode=dark&v=2026-11-11" width="49%" alt="imene-ch: " /></picture></a> <a href="https://github.com/imene-ch/lab-1"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=3&r=lab-1&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=imene-ch&i=3&r=lab-1&mode=dark&v=2026-11-11" width="49%" alt="lab-1: " /></picture></a>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=imene-ch&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=imene-ch&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, HTML, Python, CSS, JavaScript" />
+</picture>
 
-## About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=imene-ch&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=imene-ch&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-I'm a Master's student in **Big Data & Data Science** at Horizon School of Digital Technologies, with a background in Computer Systems Engineering (Embedded Systems & IoT). I'm passionate about data analysis and AI-driven optimization, with hands-on experience building tools that solve real operational problems  from flight schedule optimization to IoT-based sensor systems.
+<a href="https://github.com/imene-ch">GitHub</a>
 
-- 🎓 Currently pursuing a Master's in Big Data & Data Science (2025 – Present)
-- 🛫 Built an AI-based flight schedule optimization tool during my final year project at **Nouvelair**
-- 🔌 Worked on IoT sensor systems for parking management at **Habib Bourguiba International Airport**
-- 🌍 Languages: Arabic (native), French (fluent), English (B2 / IELTS 5.5)
-- 📍 Based in Monastir, Tunisia
-
-<br/>
-
-## Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=py,java,c,js,php,html,css,mysql,r" />
-</p>
-
-<br/>
-
-## What I've Worked On
-
-✈️ **Flight Schedule Optimization** — AI-based timetable optimization tool, final year project at Nouvelair
-
-🅿️ **Smart Parking Sensors** — IoT sensor system for airport parking management, internship at Socoste TAV
-
-<sub>Detailed write-ups in the pinned repos below ↓</sub>
-
-<br/>
-
-<div align="center">
-
-📫 Open to opportunities and collaborations in data science and AI — feel free to reach out.
-
-<a href="https://www.linkedin.com/in/chehata-imene-59b347311">LinkedIn</a> · <a href="mailto:chehataimene9@gmail.com">Email</a>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer&animation=fadeIn" width="100%"/>
-
-</div>
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=imene-ch">GitSkins</a></sub>
