@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="280" viewBox="0 0 410 280"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0F6"/><stop offset=".5" stop-color="#F9D3E5"/><stop offset="1" stop-color="#E6C6F5"/></linearGradient><linearGradient id="pk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF69B4"/><stop offset="1" stop-color="#C58BF2"/></linearGradient><filter id="sh" x="-10%" y="-10%" width="120%" height="135%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#EF93C4" flood-opacity=".28"/></filter><filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".6"/></pattern><pattern id="wall" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="#FDE3EF"/><rect width="18" height="36" fill="#FFEAF4"/></pattern></defs><style>
+.tw{animation:tw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.5)}50%{opacity:1;transform:scale(1.15)}}
+.fu{animation:fu 8s ease-in infinite}
+@keyframes fu{0%{transform:translateY(0);opacity:0}12%{opacity:.9}100%{transform:translateY(-120px);opacity:0}}
+.bb{animation:bb 3.4s ease-in-out infinite alternate}
+@keyframes bb{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+.flap{animation:flap .45s ease-in-out infinite alternate}
+@keyframes flap{from{transform:scaleX(1)}to{transform:scaleX(.3)}}
+.drift{animation:dr 9s ease-in-out infinite alternate}
+@keyframes dr{from{transform:translate(0,0)}to{transform:translate(26px,18px)}}
+.blinkc{animation:bc 1s steps(1) infinite}
+@keyframes bc{50%{opacity:0}}
+.spin{animation:sp 6s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes sp{to{transform:rotate(360deg)}}
+.pulse{animation:pu 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pu{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+.dash{animation:ds 1.5s linear infinite}
+@keyframes ds{to{stroke-dashoffset:-10}}
+.grow{transform-box:fill-box;transform-origin:0 50%;animation:gr 7s ease-out infinite}
+@keyframes gr{0%{transform:scaleX(0)}25%,100%{transform:scaleX(1)}}
+.nb{animation:nb 2.8s ease-in-out infinite alternate}
+@keyframes nb{from{transform:translateY(0)}to{transform:translateY(-7px)}}
+.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq .8s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+</style><g transform="translate(6,8)"><g class="bb" style="animation-delay:-2s;animation-duration:6s"><rect width="398" height="250" rx="22" fill="#fff" fill-opacity=".8" stroke="#EF93C4" stroke-width="2" filter="url(#sh)"/><g transform="translate(340,52)"><g class="bb"><path fill="#FF69B4" d="M0 -12L26 0L0 12L-26 0Z"/><path fill="#EF93C4" d="M-14 5V16Q0 24 14 16V5L0 12Z"/><path d="M26 0V14" stroke="#C58BF2" stroke-width="2.5"/></g></g><rect x="24" y="24" width="56" height="22" rx="11.0" fill="#FF69B4"/><text x="52.0" y="38.96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" >NOW</text><text x="24" y="76" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#6B2F55" text-anchor="start" >M2 Big Data &amp; Data Science</text><text x="24" y="98" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="normal" fill="#A5557F" text-anchor="start" >Horizon School of Digital Technologies</text><path d="M24 114H374" stroke="#EF93C4" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/><rect x="24" y="128" width="74" height="22" rx="11.0" fill="#C58BF2"/><text x="61.0" y="142.96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="11" font-weight="700" fill="#fff" text-anchor="middle" >BACHELOR</text><text x="24" y="176" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#6B2F55" text-anchor="start" >Computer Systems Engineering</text><text x="24" y="198" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="normal" fill="#A5557F" text-anchor="start" >Embedded Systems &amp; IoT</text><text x="24" y="218" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="normal" fill="#A5557F" text-anchor="start" >ISITCOM Hammam Sousse</text></g></g></svg>
